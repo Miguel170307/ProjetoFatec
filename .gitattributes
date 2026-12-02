@@ -1,0 +1,4 @@
+# Explicit language classification for GitHub Linguist
+*.html linguist-language=HTML linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true linguist-vendored=false linguist-generated=false
+*.js linguist-language=JavaScript linguist-detectable=true linguist-vendored=false linguist-generated=false
