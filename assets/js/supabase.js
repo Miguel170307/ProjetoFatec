@@ -1,0 +1,2 @@
+import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
+export const supabase=createClient('https://nhuskjofbhzdqicpfrig.supabase.co','sb_publishable_fgRhD0xbXnzLaskGi2iU9Q_khIUu81n');
